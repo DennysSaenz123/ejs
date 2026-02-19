@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello, EJS</h1>
+    <h2>hi there , <%= user.name %>!</h2>
+    <h2>Your gade is, <%= user.grade %>!</h2>
+    <% if(user.grade > 2.0){ %>
+        <p>You're passing!</p>
+    <% } else{ %>
+        <p>STUDYH HARDER</p>
+    <% } %>
+    <% if(user.age >= 21) { %>
+        <p>HOLY UNC!</p>
+    <% } else { %>
+        <p>sleep</p>
+    <% } %>
+        <h3>Hobbies</h3>
+        <ul>
+    <% user.hobbies.forEach(hobby => { %>
+        <li><%= hobby%></li>
+    <%})%>
+        </ul>
+         <h3>Pets</h3>
+        <ol>
+    <% user.pets.forEach(pet => { %>
+        <li><%= pet%></li>
+    <%})%>
+        </ol>
+</html>
+</html>
